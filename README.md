@@ -18,7 +18,7 @@ I care about the boring details. Every claim gets a source, every tool gets test
 ```ts
 const anshumaan = {
   role: "Software engineer · founder-minded builder",
-  building: ["Tumblrr AI", "BillBrake", "PasteProof"],
+  building: ["Tumblrr AI", "assertlock", "BillBrake", "PasteProof"],
   focus: ["AI agent reliability", "developer tools", "SaaS"],
   stack: ["TypeScript", "JavaScript", "Node.js", "Python", "C++", "Java", "SQL"],
   principles: ["ship small, ship often", "every claim has a source", "tests before launch"],
@@ -31,6 +31,7 @@ const anshumaan = {
 | Project | What it does |
 |---|---|
 | **[Tumblrr AI](https://www.tumblrr.tech/)** | Breaks production AI agents on purpose, before your customers do. Domain-specific adversarial cases, consistency runs and severity-ranked findings reports. |
+| **[assertlock](https://github.com/AnshumaanSinghh/assertlock)** · [live demo](https://github.com/AnshumaanSinghh/assertlock/pull/2) | Catches AI coding agents cheating to make CI green. Fails the build when a change skips tests, deletes assertions, adds `\|\| true` to CI or lowers coverage. Deterministic, zero dependencies, JS/TS, Python, Go and Rust. |
 | **[BillBrake](https://github.com/AnshumaanSinghh/billbrake)** · [live site](https://anshumaansinghh.github.io/billbrake/) | A free, open-source guide to which of 32 developer services (AWS, Google Cloud, Vercel, OpenAI, Firebase and more) can surprise you with a bill, and how to put a hard spending cap on each. Every claim links to official documentation, and a monthly check flags anything that needs re-verifying. |
 | **PasteProof** · coming soon | Finds every code example in a README, runs it in seven languages, and points to the exact line that broke. One command, zero dependencies. |
 
@@ -45,7 +46,7 @@ const anshumaan = {
 ## 🧠 How I work
 
 - **Read the source, not the summary.** Official docs and real behaviour beat blog posts.
-- **Small, sharp tools.** PasteProof has zero runtime dependencies, on purpose.
+- **Small, sharp tools.** assertlock and PasteProof have zero runtime dependencies, on purpose.
 - **Prove it before shipping.** Tests, real-world checks and a link check before anything goes public.
 - **Write for beginners.** If a sentence needs a second read, I rewrite it.
 
@@ -67,7 +68,7 @@ const anshumaan = {
 
 ## 📡 Right now
 
-- 🔭 Building Tumblrr AI, and BillBrake and PasteProof in public
+- 🔭 Building Tumblrr AI, plus assertlock, BillBrake and PasteProof in public
 - 💬 Ask me about testing AI agents, cloud billing traps, developer tools, Node.js or Python
 - 🤝 Looking for co-founders, collaborators and early users for developer tools
 - 🌐 Website: [tumblrr.tech](https://www.tumblrr.tech/)
