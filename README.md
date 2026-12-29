@@ -33,15 +33,18 @@ const anshumaan = {
 | **[Tumblrr AI](https://www.tumblrr.tech/)** | Breaks production AI agents on purpose, before your customers do. Domain-specific adversarial cases, consistency runs and severity-ranked findings reports. |
 | **[assertlock](https://github.com/AnshumaanSinghh/assertlock)** · [live demo](https://github.com/AnshumaanSinghh/assertlock/pull/2) | Catches AI coding agents cheating to make CI green. Fails the build when a change skips tests, deletes assertions, adds `\|\| true` to CI or lowers coverage. Deterministic, zero dependencies, JS/TS, Python, Go and Rust. |
 | **[BillBrake](https://github.com/AnshumaanSinghh/billbrake)** · [live site](https://anshumaansinghh.github.io/billbrake/) | A free, open-source guide to which of 32 developer services (AWS, Google Cloud, Vercel, OpenAI, Firebase and more) can surprise you with a bill, and how to put a hard spending cap on each. Every claim links to official documentation, and a monthly check flags anything that needs re-verifying. |
-| **PasteProof** · coming soon | Finds every code example in a README, runs it in seven languages, and points to the exact line that broke. One command, zero dependencies. |
+| **[Stackmap](https://github.com/AnshumaanSinghh/Stackmap)** · [live examples](https://anshumaansinghh.github.io/Stackmap/) | Draws an architecture map from your code and links every box to the line that put it there. In a hand check of 30 apps, 92% of its findings were right and it found 49% of the technologies they use, so treat it as a start, not a full inventory. |
+| **[Stack Census](https://github.com/AnshumaanSinghh/stack-census)** · [explore](https://anshumaansinghh.github.io/stack-census/) | What 1,000 open-source apps are built with, measured from their code with Stackmap. The numbers are lower bounds. |
+| **[DeprecationBench](https://github.com/AnshumaanSinghh/deprecationbench)** · [site](https://anshumaansinghh.github.io/deprecationbench/) | 139 sourced breaking changes in 60 libraries, built to test which AI models write outdated code. No model results published yet. |
+| **PasteProof** · coming soon | Runs the code examples in READMEs and docs, in seven languages, and points to the exact line that broke. One command, zero dependencies. |
 
 ## 🛠 Featured projects
 
 | Project | Highlights |
 |---|---|
-| **[YouNxt AI](https://github.com/AnshumaanSinghh/younxt)** | An AI-powered decision engine that simulates future outcomes to help people make better choices. Multi-model AI orchestration with a fail-safe architecture. |
-| **[TaskFlow](https://github.com/AnshumaanSinghh/team-task-manager)** | A team task-management SaaS: Kanban boards, analytics, role-based access control and dark mode. |
-| **[Unbeatable Tic Tac Toe](https://github.com/AnshumaanSinghh/Tictactoe)** | Minimax with alpha-beta pruning, so Hard mode is mathematically unbeatable. Clean architecture and a polished desktop-style UI. |
+| **[YouNxt](https://github.com/AnshumaanSinghh/younxt)** · [live app](https://anshumaansinghh.github.io/younxt/) | One concrete next move, and a 7, 30 and 90 day forecast simulated from your own follow-through. The repo is a showcase; the source is private. |
+| **[TaskFlow](https://github.com/AnshumaanSinghh/team-task-manager)** · [live app](https://taskflow-app-five-inky.vercel.app) | A team task manager: Kanban with blockers and WIP limits, focus sessions, async standups and role-based access. |
+| **[Unbeatable Tic Tac Toe](https://github.com/AnshumaanSinghh/Tictactoe)** | Minimax with alpha-beta pruning, so Hard mode never loses: the tests play every possible game against it. A single-file Python desktop app. |
 
 ## 🧠 How I work
 
